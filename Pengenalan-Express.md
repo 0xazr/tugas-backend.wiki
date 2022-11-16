@@ -1,7 +1,3 @@
-# Pengenalan Express
-
-***
-
 ## Setup Express
 
 Buat sebuah folder kemudian jalankan perintah berikut pada cmd
