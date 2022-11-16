@@ -24,5 +24,26 @@ Cors dapat dicari lebih lanjut di [Link berikut](https://www.npmjs.com/package/c
 Axios digunakan untuk melakukan request data melalui http. 
 Axios dapat dicari lebih lanjut di [Link berikut](https://www.npmjs.com/package/axios).
 
+Untuk mencoba menggunakan express, buatlah file bernama index.js kemudian isikan code berikut
+
+```
+let express = require('express');
+let app = express();
+
+let port = 800;
+
+app.get('/', function(req, res) {
+    res.send("hello world!");
+});
+
+app.listen(port, () => {
+  console.log(`Listening on port ${port}`);
+});
+```
+
+Kemudian jalankan perintah `nodemon index.js` pada terminal atau cmd. Selanjutnya buka browser dan ketikkan `localhost:800` sehingga akan muncul sebagai berikut
+
+![localhost](https://drive.google.com/file/d/1h0QwprVmshLTtUrrGowzw41hiTh5XyAp/view?usp=share_link)
+
 
 ## Setup Firebase
