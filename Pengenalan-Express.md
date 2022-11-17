@@ -50,7 +50,11 @@ Kemudian pada `package.json` di bagian scripts tambahkan berikut ini
 
 # Setup Vue
 
-Selanjutnya pada kembali ke folder `tugas-backend` lalukan git clone dari repository berikut.
+Selanjutnya pada kembali ke folder `tugas-backend` lalukan git clone dari repository berikut. Kemudian jalankan perintah berikut pada folder yang `fronted`.
+
+`$ npm i`
+
+`$ npm run dev`
 
 Sehingga pada akhirnya struktur folder menjadi
 
