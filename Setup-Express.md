@@ -1,7 +1,3 @@
-Untuk langkah awal buat sebuah folder baru, dimana untuk menyimpan semua file dalam langkah - langkah ini. Dalam contoh kali ini akan dibuat folder bernama `tugas-backend`.
-
-# Setup Express
-
 Dalam folder `tugas-backend` buat lagi sebuah folder baru. Yang mana dalam contoh ini bernama `server` kemudian jalankan perintah berikut pada folder `server` di cmd
 
 `$ npm init`
