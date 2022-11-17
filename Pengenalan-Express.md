@@ -24,6 +24,18 @@ const port = 3000;
 app.use(cors());
 app.use(bodyParser.json());
 
+import firebase from 'firebase/compat/app';
+import 'firebase/compat/firestore';
+import { getAuth, signInWithEmailAndPassword } from 'firebase/auth';
+
+// isikan firebaseConfig disini
+const firebaseConfig = {}; 
+
+const firebaseApp = firebase.initializeApp(firebaseConfig);
+const auth = getAuth(firebaseApp);
+
+const db = firebaseApp.firestore();
+
 app.listen(port, () => {
   console.log(`Listening on port ${port}`);
 });
@@ -50,4 +62,27 @@ tugas-backend
 
 # Setup Firebase
 
-Pada folder `server` 
+Pada folder `frontend` copy code berikut pada `src/stores/index.js`
+
+```
+import { defineStore } from "pinia";
+import axios from "axios";
+import { initializeApp } from "firebase/app";
+import {
+  getFirestore,
+  collection,
+  onSnapshot,
+} from "firebase/firestore";
+
+// isikan config disini
+const firebaseConfig = {};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+export const useApp = defineStore({
+    id: "App",
+    state: () => ({}),
+    actions: {},
+});
+```
