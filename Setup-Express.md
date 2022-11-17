@@ -6,6 +6,21 @@ Dalam folder `tugas-backend` buat lagi sebuah folder baru. Yang mana dalam conto
 
 `$ npm i express body-parser cors firebase axios`
 
+Selanjutnya, buat file `controller.js` dan isikan code berikut
+```
+import express from "express";
+import bodyParser from "body-parser";
+
+const router = express.Router();
+router.use(bodyParser.json());
+
+router.get("/", (req, res) => {
+  res.send("Hello World!");
+});
+
+export default router;
+```
+
 Selanjutnya, buat file `app.js` kemudian isinya code berikut 
 
 ```
@@ -23,22 +38,6 @@ app.use("/", router);
 app.listen(port, () => {
   console.log(`Listening on port ${port}`);
 });
-```
-
-Selanjutnya, buat file `controller.js` dan isikan code berikut
-```
-import express from "express";
-import bodyParser from "body-parser";
-import { db, auth } from "./config.js";
-
-const router = express.Router();
-router.use(bodyParser.json());
-
-router.get("/", (req, res) => {
-  res.send("Hello World!");
-});
-
-export default router;
 ```
 
 Kemudian pada `package.json` di bagian scripts tambahkan berikut ini
