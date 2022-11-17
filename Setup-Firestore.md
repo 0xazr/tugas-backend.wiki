@@ -1,3 +1,30 @@
+# Firestore Backend
+
+Pada folder `server` buat file baru bernama `config.js` dan isikan code berikut.
+
+```
+import firebase from "firebase/compat/app";
+import "firebase/compat/firestore";
+import { getAuth, signInWithEmailAndPassword } from "firebase/auth";
+
+// isikan firebaseConfig disini
+const firebaseConfig = {};
+
+const firebaseApp = firebase.initializeApp(firebaseConfig);
+export const auth = getAuth(firebaseApp);
+
+export const db = firebaseApp.firestore();
+```
+
+Kemudian pada file `controller.js` tambahkan code berikut
+
+```
+// ....
+import { db, auth } from "./config.js";
+```
+
+# Firestore Frontend
+
 Pada folder `frontend` copy code berikut pada `src/stores/index.js`.
 
 ```
