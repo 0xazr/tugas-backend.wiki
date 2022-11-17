@@ -2,6 +2,8 @@
 
 # Consume API Create di Frontend
 
+Tambahkan function `addUser` pada actions.
+
 ```
 // .....
 
