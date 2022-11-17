@@ -1,6 +1,8 @@
+Untuk langkah awal buat sebuah folder baru, dimana untuk menyimpan semua file dalam langkah - langkah ini. Dalam contoh kali ini akan dibuat folder bernama `tugas-backend`.
+
 ## Setup Express
 
-Buat sebuah folder kemudian jalankan perintah berikut pada cmd
+Dalam folder `tugas-backend` buat lagi sebuah folder baru. Yang mana dalam contoh ini bernama `server` kemudian jalankan perintah berikut pada folder `server` di cmd
 
 `$ npm init`
 
@@ -46,5 +48,25 @@ Kemudian jalankan perintah `nodemon index.js` pada terminal atau cmd. Selanjutny
 
 ![localhost](https://drive.google.com/file/d/1h0QwprVmshLTtUrrGowzw41hiTh5XyAp/view?usp=share_link)
 
+
+## Setup Vue
+
+Selanjutnya pada kembali ke folder `tugas-backend` jalankan perintah berikut pada cmd
+
+`$ npm init vue@latest`
+
+kemudian jalankan perintah yang di highlight hijau.
+
+`$ cd frontend`
+
+`$ npm install`
+
+Sehingga pada akhirnya struktur folder menjadi
+
+```
+tugas-backend
+-- server
+-- frontend
+```
 
 ## Setup Firebase
