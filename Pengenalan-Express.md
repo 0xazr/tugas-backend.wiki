@@ -29,6 +29,13 @@ app.listen(port, () => {
 });
 ```
 
+Kemudian pada `package.json` di bagian scripts tambahkan berikut ini
+```
+"scripts": {
+    "test": "nodemon index.js"
+  },
+```
+
 # Setup Vue
 
 Selanjutnya pada kembali ke folder `tugas-backend` lalukan git clone dari repository berikut.
