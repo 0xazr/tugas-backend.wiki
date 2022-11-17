@@ -2,6 +2,8 @@
 
 # Consume API Read di Frontend
 
+Tambahkan function `getUsers` pada actions.
+
 ```
 // .....
 
