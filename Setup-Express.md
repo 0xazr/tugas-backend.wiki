@@ -43,7 +43,7 @@ app.listen(port, () => {
 Kemudian pada `package.json` di bagian scripts tambahkan berikut ini
 ```
 "scripts": {
-    "test": "nodemon app.s"
+    "test": "nodemon app.js"
   },
 ```
 
