@@ -1,8 +1,34 @@
 # Create pada Backend
 
+Pada file `controller.js` di folder `server` tambahkan code berikut
+
+```
+router.post("/users", (req, res) => {
+  try {
+    var nama = req.body.nama;
+    var email = req.body.email;
+
+    db.collection("users").add({
+      nama: nama,
+      email: email,
+    });
+
+    res.send({
+      status: true,
+      message: "Data berhasil disimpan",
+    });
+  } catch (error) {
+    res.send({
+      status: false,
+      message: "Data gagal disimpan",
+    });
+  }
+});
+```
+
 # Consume API Create di Frontend
 
-Tambahkan function `addUser` pada actions.
+Tambahkan function `addUser` pada actions di `src/stores/index.js`.
 
 ```
 // .....
