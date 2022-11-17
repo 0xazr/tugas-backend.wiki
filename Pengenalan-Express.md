@@ -48,6 +48,10 @@ Kemudian pada `package.json` di bagian scripts tambahkan berikut ini
   },
 ```
 
+Untuk menjalankan program backend dalam hal ini `index.js`, maka jalankan perintah berikut pada folder `server`
+
+`$ nodemon test`
+
 # Setup Vue
 
 Selanjutnya pada kembali ke folder `tugas-backend` lalukan git clone dari repository berikut. Kemudian jalankan perintah berikut pada folder yang `fronted`.
