@@ -74,7 +74,7 @@ import {
   onSnapshot,
 } from "firebase/firestore";
 
-// isikan config disini
+// isikan firebaseConfig disini
 const firebaseConfig = {};
 
 const app = initializeApp(firebaseConfig);
