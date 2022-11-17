@@ -1,4 +1,4 @@
 Disusun oleh :
 - M. Azril Fathoni
 - Midyanisa Yuniar
-- Moch. Sulthan Arief R.
+- Moh. Sulthan Arief R.
