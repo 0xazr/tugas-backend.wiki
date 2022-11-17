@@ -6,44 +6,48 @@ Dalam folder `tugas-backend` buat lagi sebuah folder baru. Yang mana dalam conto
 
 `$ npm i express body-parser cors firebase axios`
 
-Selanjutnya, buat file `index.js` kemudian isinya code berikut 
+Selanjutnya, buat file `app.js` kemudian isinya code berikut 
 
 ```
-import bodyParser from 'body-parser';
-import express from 'express';
-import cors from 'cors';
-import { body, validationResult } from 'express-validator';
+import express from "express";
+import cors from "cors";
+import router from "./controller.js";
 
 const app = express();
 const port = 3000;
 
 app.use(cors());
-app.use(bodyParser.json());
 
-import firebase from 'firebase/compat/app';
-import 'firebase/compat/firestore';
-import { getAuth, signInWithEmailAndPassword } from 'firebase/auth';
-
-// isikan firebaseConfig disini
-const firebaseConfig = {}; 
-
-const firebaseApp = firebase.initializeApp(firebaseConfig);
-const auth = getAuth(firebaseApp);
-
-const db = firebaseApp.firestore();
+app.use("/", router);
 
 app.listen(port, () => {
   console.log(`Listening on port ${port}`);
 });
 ```
 
+Selanjutnya, buat file `controller.js` dan isikan code berikut
+```
+import express from "express";
+import bodyParser from "body-parser";
+import { db, auth } from "./config.js";
+
+const router = express.Router();
+router.use(bodyParser.json());
+
+router.get("/", (req, res) => {
+  res.send("Hello World!");
+});
+
+export default router;
+```
+
 Kemudian pada `package.json` di bagian scripts tambahkan berikut ini
 ```
 "scripts": {
-    "test": "nodemon index.js"
+    "test": "nodemon app.s"
   },
 ```
 
-Untuk menjalankan program backend dalam hal ini `index.js`, maka jalankan perintah berikut pada folder `server`
+Untuk menjalankan program backend dalam hal ini `app.js`, maka jalankan perintah berikut pada folder `server`
 
 `$ nodemon test`
