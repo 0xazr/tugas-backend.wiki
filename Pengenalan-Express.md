@@ -1,6 +1,6 @@
 Untuk langkah awal buat sebuah folder baru, dimana untuk menyimpan semua file dalam langkah - langkah ini. Dalam contoh kali ini akan dibuat folder bernama `tugas-backend`.
 
-## Setup Express
+# Setup Express
 
 Dalam folder `tugas-backend` buat lagi sebuah folder baru. Yang mana dalam contoh ini bernama `server` kemudian jalankan perintah berikut pada folder `server` di cmd
 
@@ -49,7 +49,7 @@ Kemudian jalankan perintah `nodemon index.js` pada terminal atau cmd. Selanjutny
 ![localhost](https://drive.google.com/file/d/1h0QwprVmshLTtUrrGowzw41hiTh5XyAp/view?usp=share_link)
 
 
-## Setup Vue
+# Setup Vue
 
 Selanjutnya pada kembali ke folder `tugas-backend` jalankan perintah berikut pada cmd
 
@@ -69,4 +69,4 @@ tugas-backend
 -- frontend
 ```
 
-## Setup Firebase
+# Setup Firebase
