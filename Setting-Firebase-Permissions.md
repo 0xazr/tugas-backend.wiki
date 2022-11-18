@@ -27,10 +27,10 @@ service cloud.firestore {
 }
 ```
 Penjelasan : 
-- `allow read: if true;` Izinkan untuk **read** database tanpa syarat apa pun.
-- `allow write, delete, update: if request.auth != null;` Izinkan untuk **write**, **delete**, **update**, jika request menggunakan autentikasi.
+- `allow read: if true;` Izinkan untuk **read** pada database tanpa syarat apa pun.
+- `allow write, delete, update: if request.auth != null;` Izinkan untuk **write**, **delete**, **update** pada database, jika request menggunakan autentikasi.
 13. Kemudian klik **publish**. 
-14. Sekarang, request untuk **write**, **delete**, **update**, terhadap Firestore hanya bisa dilakukan jika menggunakan autentikasi.
+14. Sekarang, request untuk **write**, **delete**, **update**, terhadap database hanya bisa dilakukan jika menggunakan autentikasi.
 14. Untuk menggunakan autentikasi, kita dapat menggunakan fungsi [getAuth, signInWithEmailAndPassword](https://firebase.google.com/docs/auth/web/password-auth#sign_in_a_user_with_an_email_address_and_password) yang ada pada modul `firebase/auth`.
 15. Tambahkan kode berikut pada file `config.js` di folder `/server`.
 
@@ -52,4 +52,4 @@ signInWithEmailAndPassword(auth, email, password)
     const errorMessage = error.message;
   });
 ```
-16. Sekarang, request untuk **write**, **delete**, **update**, terhadap Firestore dapat dilakukan kembali.
+16. Sekarang, request untuk **write**, **delete**, **update**, terhadap database dapat dilakukan kembali.
