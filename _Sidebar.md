@@ -7,3 +7,4 @@
 7. [Basic Read](https://github.com/0xazr/tugas-backend/wiki/Basic-Read)
 8. [Basic Update](https://github.com/0xazr/tugas-backend/wiki/Basic-Update)
 9. [Basic Delete](https://github.com/0xazr/tugas-backend/wiki/Basic-Delete)
+10. [Setting Firebase Permissions](https://github.com/0xazr/tugas-backend/wiki/Setting-Firebase-Permissions)
