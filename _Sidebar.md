@@ -1,6 +1,6 @@
 1. [Pre-requisite](https://github.com/0xazr/tugas-backend/wiki/Pre-requisite)
 2. [Pengenalan Express](https://github.com/0xazr/tugas-backend/wiki/Pengenalan-Express)
-3. [Setup New Project](https://github.com/0xazr/tugas-backend/wiki/Make-New-Projecthttps://github.com/0xazr/tugas-backend/wiki/Setup-New-Project)
+3. [Setup New Project](https://github.com/0xazr/tugas-backend/wiki/Setup-New-Project)
 4. [Setup Express](https://github.com/0xazr/tugas-backend/wiki/Setup-Express)
 5. [Setup Firestore](https://github.com/0xazr/tugas-backend/wiki/Setup-Firestore)
 6. [Basic Create](https://github.com/0xazr/tugas-backend/wiki/Basic-Create)
