@@ -12,8 +12,7 @@ Manfaat yang didapatkan apabila menggunakan API :
 - Pengembangan aplikasi lebih efisien
 - Meringankan beban server
 
-# Konsep-konsep yang perlu dipahami sebelum membuat API
-## Penjelasan singkat tentang HTTP Request
+# Penjelasan singkat tentang HTTP Request
 Ketika seseorang mengakses sebuah website menggunakan browser, contohnya seperti ketika mengakses halaman Google, yang sebenarnya terjadi adalah kita mengirimkan HTTP Request kepada server Google. Contoh dari HTTP Request yang sangat sederhana adalah seperti ini :
 ```
 GET / HTTP/1.1
@@ -23,10 +22,7 @@ Penjelasan dari HTTP Request di atas :
 - `GET` adalah HTTP method yang digunakan. Ada berbagai macam HTTP method, diantaranya `GET`, `POST`, `PUT`, `PATCH`, `DELETE`, dan lain sebagainya. Untuk penjelasan lebih lengkapnya ada [disini](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods).
 - `/` adalah path yang diminta.
 - `HTTP/1.1` adalah versi HTTP yang dipakai.
-- `Host` header adalah sebagai informasi tambahan bagi server yang dituju.
-
-## Penjelasan singkat tentang CORS
-Cross-origin resource sharing (CORS) adalah fitur keamanan browser yang membatasi permintaan HTTP lintas asal yang dimulai dari skrip yang berjalan di browser sehingga untuk menggunakan REST API yang menerima permintaan HTTP lintas asal yang tidak sederhana, harus mengaktifkan CORS dengan cara menginstall cors.
+- `Host` adalah salah satu HTTP header yang berfungsi sebagai informasi tambahan bagi server yang dituju.
 
 # Source
 [https://dev.to/hackthisfall/what-is-api-explained-in-easy-way-5aih](https://dev.to/hackthisfall/what-is-api-explained-in-easy-way-5aih)
