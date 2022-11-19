@@ -49,4 +49,4 @@ Kemudian pada `package.json` di bagian scripts tambahkan berikut ini
 
 Untuk menjalankan program backend dalam hal ini `app.js`, maka jalankan perintah berikut pada folder `server`
 
-`$ nodemon test`
+`$ npm run test`
