@@ -40,7 +40,16 @@ export const useApp = defineStore({
             users.push({ id: doc.id, ...doc.data() });
           });
           this.users = users;
-        });
+        },
+        error => {
+          Swal.fire({
+            title: 'Error!',
+            text: `Seems like there is an error while connecting to Firestore<br>${error}`,
+            icon: 'error',
+            confirmButtonText: 'Cool'
+          });
+        }
+        );
       },
     },
 });
