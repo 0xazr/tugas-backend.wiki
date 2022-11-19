@@ -38,8 +38,27 @@ export const useApp = defineStore({
     id: "App",
     state: () => ({}),
     actions: {
-      async editUser(user) {
-        await axios.patch('http://127.0.0.1:3000/users/' + user.id, user);
+async editUser(user) {
+        await axios.patch('http://127.0.0.1:3000/users/' + user.id, user)
+        .then((response) => {
+          if(response.status) {
+            Swal.fire({
+              title: 'Success!',
+              text: `Succesesfully update user ${user.nama}`,
+              icon: 'success',
+              timer: 1500,
+              showConfirmButton: false,
+            });
+          }
+        }, (error) => {
+          Swal.fire({
+            title: 'Error!',
+            text: `Seems like there is an error while updating user ${user.nama}<br>${error}`,
+            icon: 'error',
+            timer: 1500,
+            showConfirmButton: false,
+          });
+        });
         this.closeEditUserMenu();
       }
     },
