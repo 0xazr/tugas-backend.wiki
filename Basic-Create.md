@@ -52,6 +52,25 @@ export const useApp = defineStore({
         await axios.post('http://127.0.0.1:3000/users', {
           nama: user.name,
           email: user.email
+        })
+        .then((response) => {
+          if(response.status) {
+            Swal.fire({
+              title: 'Success!',
+              text: `Succesesfully added user ${user.name}`,
+              icon: 'success',
+              timer: 1500,
+              showConfirmButton: false,
+            });
+          }
+        }, (error) => {
+          Swal.fire({
+            title: 'Error!',
+            text: `Seems like there is an error while adding user ${user.name}<br>${error}`,
+            icon: 'error',
+            timer: 1500,
+            showConfirmButton: false,
+          });
         });
         this.input.user.name = '';
         this.input.user.email = '';
