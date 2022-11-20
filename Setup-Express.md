@@ -42,6 +42,7 @@ app.listen(port, () => {
 
 Kemudian pada `package.json` di bagian scripts tambahkan berikut ini
 ```
+  "main": "app.js",
   "scripts": {
     "start": "nodemon app.js"
   },
