@@ -12,7 +12,7 @@ Selanjutnya, buat file `index.js` kemudian isinya code berikut
 let express = require('express');
 let app = express();
 
-let port = 800;
+let port = 3000;
 
 app.get('/', function(req, res) {
     res.send("hello world!");
