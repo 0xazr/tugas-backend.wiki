@@ -40,7 +40,7 @@ app.listen(port, () => {
 });
 ```
 
-Kemudian pada `package.json` di bagian scripts tambahkan berikut ini
+Kemudian pada `package.json` tambahkan code berikut
 ```
   "main": "app.js",
   "scripts": {
