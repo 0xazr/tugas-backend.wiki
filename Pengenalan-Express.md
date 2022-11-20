@@ -35,4 +35,4 @@ Untuk menjalankannya ketikkan perintah berikut pada terminal atau cmd
 
 `$ nodemon test`
 
-Selanjutnya buka ketikkan `localhost:800` pada browser.
+Selanjutnya buka ketikkan `localhost:3000` pada browser.
