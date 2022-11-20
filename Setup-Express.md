@@ -42,9 +42,10 @@ app.listen(port, () => {
 
 Kemudian pada `package.json` di bagian scripts tambahkan berikut ini
 ```
-"scripts": {
+  "scripts": {
     "start": "nodemon app.js"
   },
+  "type": "module"
 ```
 
 Untuk menjalankan program backend dalam hal ini `app.js`, maka jalankan perintah berikut pada folder `server`
