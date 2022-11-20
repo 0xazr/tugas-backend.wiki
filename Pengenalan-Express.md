@@ -27,12 +27,12 @@ Kemudian pada `package.json` di bagian scripts tambahkan berikut ini
 
 ```
 "scripts": {
-    "test": "nodemon index.js"
+    "start": "nodemon index.js"
   },
 ```
 
 Untuk menjalankannya ketikkan perintah berikut pada terminal atau cmd
 
-`$ nodemon test`
+`$ npm run start`
 
 Selanjutnya buka ketikkan `localhost:3000` pada browser.
