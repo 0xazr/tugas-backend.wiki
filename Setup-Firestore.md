@@ -36,6 +36,7 @@ import {
   collection,
   onSnapshot,
 } from "firebase/firestore";
+import Swal from 'sweetalert2';
 
 // isikan firebaseConfig disini
 const firebaseConfig = {};
