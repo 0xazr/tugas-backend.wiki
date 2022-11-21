@@ -4,6 +4,8 @@ Pada folder `tugas-backend` lalukan git clone dari [repository berikut.](https:/
 
 `$ npm i`
 
+`$ npm install sweetalert2`
+
 `$ npm run dev`
 
 Sehingga pada akhirnya struktur folder menjadi
