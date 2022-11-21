@@ -1,3 +1,13 @@
+# Run Program
+
+Pada folder `frontend` jalankan perintah berikut pada terminal
+
+`$ npm run dev`
+
+Buka terminal baru, kemudian pindah ke folder `server` dan jalankan perintah berikut
+
+`$ npm run start`
+
 # Update pada Backend
 
 Pada file `controller.js` didalam folder `server` tambahkan code berikut
