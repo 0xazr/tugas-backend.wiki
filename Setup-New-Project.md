@@ -15,3 +15,12 @@ tugas-backend
 ```
 
 > Folder `frontend` akan ditambahkan pada tutorial berikutnya.
+
+### Git Bash
+
+[Download disini.](https://git-scm.com/downloads)
+
+Set your username: git config --global user.name "FIRST_NAME LAST_NAME"
+
+Set your email address: git config --global user.email "MY_NAME@example.com"
+
